@@ -1,0 +1,44 @@
+name: practice_002
+description: "A new Flutter project."
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^8.1.3 # La versión puede variar, `flutter pub add` la elige por ti
+  cupertino_icons: ^1.0.2
+  flutter_native_splash: ^2.4.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_native_splash:
+  color: "#FFFFFF"  # Color de fondo del splash screen
+  image: assets/images/logo_splash.jpeg # Ruta a tu logo
+  color_dark: "#0E1534" # Color de fondo para el modo oscuro (opcional)
+  
+  # Configuración para Android y iOS
+  android_12:
+    color: "#FFFFFF"
+    image: assets/images/logo_splash.jpeg
+    color_dark: "#0E1534"
+    
+  web: false # Deshabilita el splash para web si no lo necesitas
+
+flutter_launcher_icons:
+  android: "launcher_icon"   # Nombre del ícono para Android
+  ios: true                  # Habilita la generación para iOS
+  image_path: "assets/images/icon_launcher.png" # Ruta a tu imagen
+  min_sdk_android: 21        # Versión mínima de SDK de Android
